@@ -26,8 +26,8 @@ int main() {
     Texture2D texture = LoadTexture("../res/textures/square.png");
     Sprite sprite = sprite_new(texture);
     sprite.scale = (Vector2){4, 4};
-    struct body a = {.sprite = sprite, .box = collision_box_new((Vector3){64, 64, 64}), .position = {0, 0, 0}};
-    struct body b = {.sprite = sprite, .box = collision_box_new((Vector3){64, 64, 64}), .position = {100, 100, 0}};
+    struct body a = {.sprite = sprite, .box = collision_box_new((Vector3){64, 64, 64}, 1), .position = {0, 0, 0}};
+    struct body b = {.sprite = sprite, .box = collision_box_new((Vector3){64, 64, 64}, 0), .position = {100, 100, 0}};
 
     while(!WindowShouldClose()) {
         body_a_control(&a);
